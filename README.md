@@ -8,7 +8,7 @@ GitHub Pages で公開できる静的 HTML/CSS/JS サイトとして作り直し
 
 ```
 index.html                トップ（ヒーロー → 写真カルーセル → コース → お料理 → お飲み物 → 席・空間 → お知らせ → Instagram → 店舗情報）
-information/index.html    お知らせ一覧（全 11 件の本文を掲載。トップからは #news-<id> で各記事へリンク）
+information/index.html    お知らせ一覧（全 12 件の本文を掲載。トップからは #news-<id> で各記事へリンク）
 category/index.html       旧 URL (/category/) からの転送ページ → /information/
 concept/index.html        こだわり
 course/index.html         コース（スタンダードコース・堪能コース・飲み放題内容）
